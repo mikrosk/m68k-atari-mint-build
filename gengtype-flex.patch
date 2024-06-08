@@ -1,6 +1,6 @@
-diff -ruw m68k-atari-mint-gcc-gcc-13-mintelf.old/gcc/gengtype-lex.l m68k-atari-mint-gcc-gcc-13-mintelf/gcc/gengtype-lex.l
---- m68k-atari-mint-gcc-gcc-13-mintelf.old/gcc/gengtype-lex.l
-+++ m68k-atari-mint-gcc-gcc-13-mintelf/gcc/gengtype-lex.l
+diff -ruw m68k-atari-mint-gcc-gcc-7-mint.old/gcc/gengtype-lex.l m68k-atari-mint-gcc-gcc-7-mint/gcc/gengtype-lex.l
+--- m68k-atari-mint-gcc-gcc-7-mint.old/gcc/gengtype-lex.l
++++ m68k-atari-mint-gcc-gcc-7-mint/gcc/gengtype-lex.l
 @@ -21,6 +21,9 @@
  %option noinput
  

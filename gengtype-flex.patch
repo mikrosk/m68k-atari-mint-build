@@ -1,0 +1,13 @@
+diff -ruw m68k-atari-mint-gcc-gcc-13-mintelf.old/gcc/gengtype-lex.l m68k-atari-mint-gcc-gcc-13-mintelf/gcc/gengtype-lex.l
+--- m68k-atari-mint-gcc-gcc-13-mintelf.old/gcc/gengtype-lex.l
++++ m68k-atari-mint-gcc-gcc-13-mintelf/gcc/gengtype-lex.l
+@@ -21,6 +21,9 @@
+ %option noinput
+ 
+ %{
++/* flex >= 2.6.10 defines a yybegin() macro.  */
++#undef yybegin
++
+ #ifdef HOST_GENERATOR_FILE
+ #include "config.h"
+ #define GENERATOR_FILE 1

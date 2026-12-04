@@ -137,10 +137,11 @@ $(foreach comp,$(COMPONENTS),$(eval $(call UNPACK_RULE,$(comp))))
 
 # Custom post-processing rules for specific components
 
-sources/${FOLDER_GCC}.patched: sources/${FOLDER_GCC}.ok gcc-atari.patch libcody-cxx11.patch
+sources/${FOLDER_GCC}.patched: sources/${FOLDER_GCC}.ok gcc-atari.patch libcody-cxx11.patch gengtype-flex.patch
 	cd sources/${FOLDER_GCC} && contrib/download_prerequisites --force
 	cd sources/${FOLDER_GCC} && patch -p1 < ../../gcc-atari.patch
 	cd sources/${FOLDER_GCC} && patch -p1 < ../../libcody-cxx11.patch
+	cd sources/${FOLDER_GCC} && patch -p1 < ../../gengtype-flex.patch
 	@touch $@
 
 # binutils (preliminary/full)
